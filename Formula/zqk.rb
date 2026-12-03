@@ -1,26 +1,26 @@
 class Zqk < Formula
   desc "Kernel and orchestration CLI for AI-human hybrid software engineering"
   homepage "https://zqk.dev"
-  version "0.9.1"
+  version "0.9.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/zqk-os/zqk/releases/download/v#{version}/zqk_#{version}_darwin_arm64.tar.gz"
-      sha256 "376e9b2b65e62a34cc3f7d1514b6c712096bf303a7c3ea6ef717e3e3d4ebced3"
+      sha256 "dcccaaf42e11a7251e3a6e2fd79f0279d1a2749062ca01f088239750d24fa6e2"
     else
       url "https://github.com/zqk-os/zqk/releases/download/v#{version}/zqk_#{version}_darwin_amd64.tar.gz"
-      sha256 "9f0ad5d84b4eb47c291cd062f69f7cce1b55ea2b7e3c5bc8b39c86066032e36a"
+      sha256 "0fe6e7c74c6095a6332ac59feeaf0e48fe7039cafa2e81f8d26de95c3c941795"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/zqk-os/zqk/releases/download/v#{version}/zqk_#{version}_linux_arm64.tar.gz"
-      sha256 "76d1c00053a2cf20a0c6863a1b8e974706c53ddbb0de6ddba1c940b11e8185dc"
+      sha256 "8d640a09eeb6ec33b5b2cc89a5c8e2deae395b76017fb7f0927ee7569daa3c8e"
     else
       url "https://github.com/zqk-os/zqk/releases/download/v#{version}/zqk_#{version}_linux_amd64.tar.gz"
-      sha256 "50351d94959a41613b3554b5293a95fc3d9b8acf412c8f367e0f2f2cbf20511f"
+      sha256 "6d11854ec2da2c7feb97f6612b06ff653a3f3462b2b4bcf0fc8e32dba31ad1dc"
     end
   end
 
