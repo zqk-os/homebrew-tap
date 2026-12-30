@@ -1,5 +1,5 @@
 class Zqk < Formula
-  desc "Kernel and orchestration CLI for AI-human hybrid software engineering"
+  desc "Git-backed task memory, polyglot AST search, and pre-commit gates for AI agents"
   homepage "https://zqk.dev"
   version "0.11.11"
   license "Apache-2.0"
