@@ -26,6 +26,22 @@ class Zqk < Formula
 
   def install
     bin.install "zqk"
+    bin.install_symlink "zqk" => "zgrep"
+  end
+
+  def caveats
+    <<~EOS
+      Choose how to scope your ZQK Knowledge Kernel:
+
+      1. Project-Based (Recommended for teams & isolated repos):
+         cd your-repo && zqk prime && zqk system agent-onboard --apply
+         Keeps .zqk/ scoped to one repository—smaller, focused graphs and Git-portable state.
+
+      2. User-Home (Single kernel across multiple folders):
+         cd ~ && zqk prime && zqk system agent-onboard --apply
+         Manages a wider breadth of folders from ~/.zqk/ (run `zqk system check --auto-remedy`
+         periodically to maintain kernel hygiene and performance).
+    EOS
   end
 
   test do
